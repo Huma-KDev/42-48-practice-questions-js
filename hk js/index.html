@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- ans 1 -->
+    <a href="javascript:void(0)" onclick="alert('You clicked the link!')">Click this link</a>
+    
+    <!-- ans 2 -->
+    <img src="images/mob1.webp" width="100" onclick="thanks()">
+    <img src="./images/mob2.avif" width="100" onclick="thanks()">
+    
+    <script>
+      function thanks() {
+        alert("Thanks for purchasing a phone from us!");
+      }
+    </script>
+    
+    <!-- ans 3 -->
+    <table border="1">
+        <tr><td>Jhone 10</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+        <tr><td>Doe 9</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+        <tr><td>Mark 10</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+        <tr><td>Aina 4</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+        <tr><td>Aslam 5</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+        <tr><td>Atif 7</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+        <tr><td>Sara 8</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+        <tr><td>Iqbal 10</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+        <tr><td>Huma 10</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+        <tr><td>Ahmed 9</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+
+      </table>
+      
+      <script>
+        function deleteRow(btn) {
+          btn.parentNode.parentNode.remove();
+        }
+      </script>
+
+      <!-- ans 4 -->
+      <img src="./images/mob2.avif" width="200" 
+      onmouseover="this.src='images/mob1.webp'" 
+      onmouseout="this.src='./images/mob2.avif'">
+
+      <!-- ans 5 -->
+      <h1 id="count">0</h1>
+      <button onclick="change(1)">Increase</button>
+      <button onclick="change(-1)">Decrease</button>
+      
+      <script>
+        var num = 0;
+        function change(val) {
+          num = num + val;
+          document.getElementById("count").innerHTML = num;
+        }
+      </script>
+      
+</body>
+</html>
